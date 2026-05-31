@@ -3,7 +3,8 @@ import random
 quotes=[
     "Happiness is the key to success.",
     "Belive in yourself",
-    "Consistency is the key"
+    "Consistency is the key",
+    "Dream big, start small."
 ]
 
 quote=random.choice(quotes)
